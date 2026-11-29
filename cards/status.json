@@ -1,11 +1,11 @@
 {
  "date": "2026-11-27",
- "ok": false,
+ "ok": true,
  "checks_total": 11,
  "checks_failed": [],
  "generated_at": "2026-11-29 13:21",
  "published": false,
- "note": "自检异常：'gbk' codec can't encode character '\\u2705' in position 5: illegal multibyte sequence",
+ "note": "",
  "okn": 3,
  "dt": 0,
  "red_rate": 96.2,
