@@ -1,22 +1,13 @@
 {
- "date": "2026-11-30",
- "ok": false,
+ "date": "2026-12-01",
+ "ok": true,
  "checks_total": 11,
- "checks_failed": [
-  {
-   "name": "K线文件新鲜（<12h）",
-   "detail": "24.7 小时前"
-  },
-  {
-   "name": "三池日期 = K线日期",
-   "detail": "三池 20261201 / K线 20261130"
-  }
- ],
- "generated_at": "2026-12-01 19:18",
+ "checks_failed": [],
+ "generated_at": "2026-12-01 19:20",
  "published": false,
- "note": "K线文件新鲜（<12h）（24.7 小时前）；三池日期 = K线日期（三池 20261201 / K线 20261130）",
- "okn": 3,
- "dt": 0,
- "red_rate": 88.1,
- "dev20": 1.88
+ "note": "",
+ "okn": 1,
+ "dt": 16,
+ "red_rate": 28.7,
+ "dev20": 1.22
 }
