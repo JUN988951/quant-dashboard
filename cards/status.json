@@ -1,9 +1,13 @@
 {
- "date": "",
- "ok": false,
- "checks_total": 0,
+ "date": "2026-12-03",
+ "ok": true,
+ "checks_total": 11,
  "checks_failed": [],
- "generated_at": "2026-12-03 19:35",
+ "generated_at": "2026-12-03 19:36",
  "published": false,
- "note": "状态汇总失败：'NoneType' object has no attribute 'get'"
+ "note": "",
+ "okn": 2,
+ "dt": 15,
+ "red_rate": 63.2,
+ "dev20": 1.58
 }
