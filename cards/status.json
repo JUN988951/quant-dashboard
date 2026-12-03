@@ -1,13 +1,9 @@
 {
- "date": "2026-12-02",
- "ok": true,
- "checks_total": 11,
+ "date": "",
+ "ok": false,
+ "checks_total": 0,
  "checks_failed": [],
- "generated_at": "2026-12-02 20:05",
- "published": true,
- "note": "",
- "okn": 3,
- "dt": 0,
- "red_rate": 67.1,
- "dev20": 1.65
+ "generated_at": "2026-12-03 19:35",
+ "published": false,
+ "note": "状态汇总失败：'NoneType' object has no attribute 'get'"
 }
