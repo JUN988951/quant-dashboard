@@ -1,13 +1,13 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "ok": true,
  "checks_total": 11,
  "checks_failed": [],
- "generated_at": "2026-12-07 20:05",
- "published": true,
+ "generated_at": "2026-12-08 19:15",
+ "published": false,
  "note": "",
- "okn": 0,
- "dt": 42,
- "red_rate": 29.4,
- "dev20": -0.05
+ "okn": 3,
+ "dt": 4,
+ "red_rate": 93.5,
+ "dev20": 1.07
 }
